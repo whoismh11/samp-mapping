@@ -1,5 +1,5 @@
 # SA-MP Mapping
-Some cool GTA:SA ([SA-MP](https://www.sa-mp.com)) map-edits.
 
-## Contribution
-- [Discord](https://discord.gg/2JjvhAk)
+> **Archived:** This repository is no longer maintained and is preserved for historical reference.
+
+Some GTA:SA (SA-MP) map-edits.
